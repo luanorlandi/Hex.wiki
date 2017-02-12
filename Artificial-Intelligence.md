@@ -36,4 +36,44 @@ Note that node with number 4 is not visited, this happen because we already fini
 
 The AI use this algorithm to "think" what will be his next move.
 
-The game objective is to make a path to connect each side, each move must make this from a side to 
+The game's objective is to make a path that connect each opposite side, so each move must make this reduce path. By choosing the position to play that better reduce the distance, the better will be the move.
+
+To be able to calculate a path we must first create borders like in the image below:
+
+![](https://github.com/luanorlandi/Hex/blob/master/wiki/borderBlue.png)
+![](https://github.com/luanorlandi/Hex/blob/master/wiki/borderRed.png)
+
+The border doesn't need to visible to the player. The path should connect any hexagon from a side to another.
+
+The graph for the blue player weight will be determined like this:
+
+* 1 - from a WHITE hexagon to a WHITE hexagon
+* 0 - from a WHITE hexagon to a BLUE hexagon
+* 0 - from a BLUE hexagon to a WHITE hexagon
+* 0 - from a BLUE hexagon to a BLUE hexagon
+* infinite - from a BLUE hexagon to a RED hexagon
+* infinite - from a RED hexagon to a BLUE hexagon
+* infinite - from a RED hexagon to a RED hexagon
+* infinite - from a RED hexagon to a WHITE hexagon
+* infinite - from a WHITE hexagon to a RED hexagon
+
+The same should be for the red player.
+
+With the graph built, we can execute Dijkstra and determinate the best path.
+
+## Heuristics
+
+Now that we have the shortest path to link both sides, we know all the hexagons that the AI can play that would complete the path. But now there is another problem to solve: which one of these hexagons the AI should play? For this come the heuristics.
+
+An heuristic is an approach solve something, but doesn't guarantee to be optimal. For example, one can be playing in positions close to the center.
+
+When we try to make a path close to a border, it can be easily blocked. So making moves close to the center seems a good way to play, but (later in the game) can also result in bad moves.
+
+In [Hex](https://github.com/luanorlandi/Hex) the AI use this heuristic along with others. This heuristic lose importance for the AI while the game advance, avoiding bad moves later, but can still not be optimal (or any of the other heuristics applied).
+
+***
+The heuristics in any game AI is often what makes then looks... "intelligence", and not the AI algorithm chosen (like Dijkstra).
+***
+
+# Game Theory
+
