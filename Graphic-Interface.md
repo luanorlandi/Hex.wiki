@@ -98,3 +98,27 @@ function Rectangle:pointInside(p)
 	return false
 end
 ```
+
+Here is a example using everything said in this page. Beware that the buttons in [Hex](https://github.com/luanorlandi/Hex) is actually more complex, it needs other things like a image to display.
+
+```lua
+function buttonAction()
+    -- code for the button action here
+end
+
+function checkSelect(area, pos)
+    if area:pointInside(pos) then
+        buttonAction()
+    end
+end
+
+local pos = Vector:new(2, 3)
+local size = Vector:new(2, 2)
+local buttonArea = Rectangle:new(pos, size)
+
+local touchPos = Vector:new(1, 2)
+checkSelect(buttonArea, touchPos) -- this is inside the area
+
+touchPos = Vector:new(0, 1)
+checkSelect(buttonArea, touchPos) -- this is NOT inside the area
+```
