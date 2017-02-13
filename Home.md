@@ -4,4 +4,6 @@
 
 Hex it's part of the project Math and programming in Hex (2014-2015).
 
-This wiki will guide you to the most relevant parts and show how math and programming concepts was applied in the game.
+The project was a scientific research with the objective to study and apply math and programming on game development.
+
+This wiki will guide you to the most relevant parts and show how concepts in those field of study was applied in the game.
