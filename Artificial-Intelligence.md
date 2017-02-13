@@ -1,4 +1,6 @@
-In this page, the Artificial Intelligence (AI) will be discussed in a very abstracted level, because this field of study requires a lot of concepts for a reader not familiar with programming.
+In this page, the Artificial Intelligence (AI) will be discussed in a very abstracted level, because this field of study requires a lot of concepts for a reader not familiar with programming. So those who are not familiar with programming may understand better.
+
+Keep in mind that the aim it's not to be a difficult AI, or act as a human player. The IA is built upon basic programming that could be simple to others understand and learn how it was made.
 
 # Graph
 
