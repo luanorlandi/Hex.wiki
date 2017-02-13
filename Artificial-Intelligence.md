@@ -43,7 +43,7 @@ To be able to calculate a path we must first create borders like in the image be
 ![](https://github.com/luanorlandi/Hex/blob/master/wiki/borderBlue.png)
 ![](https://github.com/luanorlandi/Hex/blob/master/wiki/borderRed.png)
 
-The border doesn't need to visible to the player. The path should connect any hexagon from a side to another.
+The border doesn't need to be visible to the player (in the game it isn't). The path should connect any hexagon from a side to another.
 
 The graph for the blue player weight will be determined like this:
 
@@ -77,3 +77,24 @@ The heuristics in any game AI is often what makes then looks... "intelligence", 
 
 # Game Theory
 
+The Game Theory is applied in a wide range of areas, not just in games. You certainly know what it is, but didn't knew it has this name.
+
+Let's look at simple example: in a game of chess, you make moves looking at the current state of the board, but sometimes (or always), you may think of your opponent's next turn, like try to make a bait for a check. At this moment, your decision depends on others reaction. When this happens, in games or not, you are using the Game Theory to make your move.
+
+We use can the Game Theory to improve our current AI for Hex.
+
+After determined the AI move, we add a new analysis which the same process as before, but with that the AI will simulate the player's move using it's own algorithm. The find the best move that it thinks it will be the player's reaction, and now compare with other possible moves and reactions.
+
+The AI in [Hex](https://github.com/luanorlandi/Hex) plays like this, it will determinate his best moves based on reactions that will less decrease the AI's path or less increase the player's path to connect the board sides.
+
+Observe the situation below:
+
+![Fail to load image :(](https://github.com/luanorlandi/Hex/blob/master/wiki/gameTheory.png)
+
+It's red player's turn. Playing on one of the hexagons between the blue's hexagons is a good move? No, because the blue player could still connect the paths, that would just waste time. The AI should try to find another way, while also trying to make moves like that to link parts of paths.
+
+***
+
+The wiki ends here. I hope you could learn something about the game, math, programming or anything with this wiki.
+
+Feel free to contact me and give suggestion if you like: [orlandi.luan@gmail.com](mailto:orlandi.luan@gmail.com)
