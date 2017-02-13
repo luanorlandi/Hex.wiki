@@ -15,7 +15,7 @@ This wiki is written in the best way possible so that anyone interested can unde
 
 #Main objective
 
-The main objective is show the concepts of analytical geometry applied in the game. However, you may learn other things about the tools, programming or game development.
+The main objective is show the concepts of math and programming applied in the game, some in a abstracted level. However, you may learn other things about the tools, programming or game development.
 
 #Contact developer
 
