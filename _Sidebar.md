@@ -1,4 +1,5 @@
 [Welcome](https://github.com/luanorlandi/Hex/wiki)
+
 [First things first](https://github.com/luanorlandi/Hex/wiki/First-things-first)
 
 [Programming in Lua](https://github.com/luanorlandi/Hex/wiki/Programming-in-Lua)
