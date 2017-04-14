@@ -1,6 +1,6 @@
 ![](https://github.com/luanorlandi/Hex/blob/master/wiki/hex.png)
 
-#Welcome to the Hex wiki!
+# Welcome to the Hex wiki!
 
 Hex it's part of the project Math and programming in Hex (2014-2015).
 
