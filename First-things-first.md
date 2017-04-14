@@ -1,4 +1,4 @@
-#Tools and language
+# Tools and language
 ![](https://github.com/luanorlandi/Swift-Space-Battle/blob/master/wiki/MOAI%20Lua.png)
 
 ***
@@ -9,11 +9,11 @@ MOAI is based only in programming (differently from [Unreal](https://www.unreale
 
 In this wiki you will see many code in Lua. You can also see the whole code of the game [here](https://github.com/luanorlandi/Hex/tree/master/src).
 
-#Requirements
+# Requirements
 
 This wiki is written in the best way possible so that anyone interested can understand everything. Even though, knowledge in math and programming may be useful or required to comprehend some subjects.
 
-#Main objective
+# Main objective
 
 The main objective is show the concepts of math and programming applied in the game, some in a abstracted level. However, you may learn other things about the tools, programming or game development.
 
