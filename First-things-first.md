@@ -17,6 +17,6 @@ This wiki is written in the best way possible so that anyone interested can unde
 
 The main objective is show the concepts of math and programming applied in the game, some in a abstracted level. However, you may learn other things about the tools, programming or game development.
 
-#Contact developer
+# Contact developer
 
 If you have any question or suggestion, please contact the developer: [orlandi.luan@gmail.com](mailto:orlandi.luan@gmail.com).
